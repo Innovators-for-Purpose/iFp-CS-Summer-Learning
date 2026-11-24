@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/ifp logo.png">
+    <title>Eden Hossaena - Project: OBLIVION</title>
+    
+</head>
+<body>
+    <ul class="topbar">
+        <li class="navtab"><a href="index.html">Home</a></li>
+        <li class="navtab"><a href="skills+projects.html">Skills and Projects</a></li>
+        <li class="navtab"><a href="interests.html">Interests</a></li>
+    </ul>
+
+    <a style="width:fit-content;height:fit-content;" href="https://innovatorsforpurpose.org/"> <img class="ifp" src="images/ifp logo.png" alt="iFp logo"> </a>
+
+     <div class="dialog-box" id="dialog-box">
+            <p>Got any other questions?</p>
+            <button onclick="showOptionOne()" class="bonusButton">Getting in touch</button>
+            <button onclick="showOptionTwo()" class="bonusButton">Fun fact</button>
+            <button onclick="showOptionThree()" class="bonusButton">About the Site</button>
+            <p id="answer-text"></p>
+        </div>
+        <button id="openDialogue" class="bonusButton" onclick="openDialogue()">?</button>
+
+
+    <break></break>
+
+    <div class="profile-box">
+        <div class="top-section">
+            <h1 float="center">OBLIVION</h1>
+        </div>
+
+        <div id="info">
+            <img src="images/OblivionMenu.png" class="projectImage"></img>
+            <p class="proj-text">
+                OBLIVION was my second project, which I worked on from ‘25 to ‘26. This game was a 2D platformer with stealth and careful navigation. The game’s story is about a dystopian world and a boy who’s joined the rebellion to protect his family--and his home--from the superintelligent malicious AI that controls it. Players must navigate several areas and obstacles to gain information and access the kill switch, where they can choose to destroy the AI or try to control it for themselves.
+            <br><br>&nbsp;&nbsp;Summer 2025:
+            </p>
+            <ul>
+                <li>Implement state machine for character movement</li>
+                <ul>
+                    <li>States for running, walking, crouch-walking, jumping, falling, standing, crouching, climbing ladders</li>
+                    <li>Involved a lot of logic with inputs and overlapping objects</li>
+                </ul>
+                <li>Grappling hook mechanic</li>
+                <ul>
+                    <li>Boosts player towards specific “grapple-able” areas</li>
+                </ul>
+            </ul>
+            <p>&nbsp;&nbsp;Summer 2026:</p>
+            <ul>
+                <li>Designed dialogue UI for NPC interaction</li>
+                <ul>
+                    <li>Blending in with game world while being legible and simple</li>
+                    <li>Reworked several times with Canva</li>
+                </ul>
+                <li>Added interactable NPCs</li>
+                <li>Implemented remote-controlled doors</li>
+                <ul>
+                    <li>Could be opened by interacting close to them with certain item</li>
+                    <li>Added more interest to level design</li>
+                </ul>
+                <li>Added rat enemies</li>
+                <ul>
+                    <li>Chase player as long as they can see them</li>
+                    <li>Delicate balance of annoying, but not too dangerous</li>
+                </ul>
+            </ul>
+        </div>
+            
+        </div>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+</html>

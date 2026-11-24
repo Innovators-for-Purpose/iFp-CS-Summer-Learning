@@ -162,6 +162,16 @@ button {
     }
 }
 
+.bonusButton {
+    font-family:'GeistPixel', 'Trebuchet MS', sans-serif;
+    background-color: #FF6435;
+    border-width: 2px;
+    border-color: #498099;
+    border-style: solid;
+    color: #3b0855;
+    cursor: pointer;
+}
+
 button:hover {
   border-width: 2px;
   background-color: #ff4dc7;
@@ -236,7 +246,7 @@ button:hover {
     bottom: 90px;
     right: 30px;
     height: auto;
-    width: 350px;
+    width: 385px;
 }
 
 #links-grid {
@@ -244,7 +254,6 @@ button:hover {
     grid-template-columns: 30% 30% 30%;
     gap: 10px;
 }
-
 
 .proj-grid {
     display: grid;
@@ -330,4 +339,11 @@ button:hover {
     font-family: "GeistPixel";
     font-style: normal;
     src: url("websitefonts/GeistPixel.woff2");
+}
+
+.projectImage {
+    width: 80%;
+    height: auto;
+    margin-left: 10%;
+    margin-right: 10%;
 }
