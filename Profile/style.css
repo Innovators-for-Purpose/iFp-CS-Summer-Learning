@@ -43,15 +43,16 @@ h2{
 
 .box{
     position: relative;
-    width: 100%;
+    width: 10%;
+    margin-left: 42%;
+
 }
 .box img{
-    width: 100%;
     transition: opacity 0.3s ease;
+
 }
 
 .profile-h{
-    width:100;
     position: absolute;
     top:0;
     left:0;
@@ -59,7 +60,7 @@ h2{
 }
 
 .box:hover .profile-h{
- opacity: 1;
+    opacity: 1;
 }
 
 .box:hover .profile-image{
