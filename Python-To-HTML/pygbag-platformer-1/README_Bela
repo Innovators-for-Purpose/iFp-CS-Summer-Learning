@@ -1,6 +1,6 @@
 # Pybag: Pyhton to HTML tutorial
 
-This project will help you connect your platformer game built using python with an HTML file that will allow people see it throught a web browser.
+This project will help you connect your platformer game built using python with an HTML file that will allow people play it throught a web browser.
 
 ## File Structure
 
@@ -20,26 +20,25 @@ python3 --version
 If Python ouputs the version number, for example: `Python 3.12.1`.
 You have python ready to work on!
 
-2. Make sure pygame is installed in your machine:
+2. Make sure Pygame is installed in your machine:
 
 Run the following in your terminal:
 ```python
 pip3 show pygame
 ```
-If Python returns a description of Pygame on the terminal you are all set to work with Python and Pygame!
+If Python outputs a description of Pygame on the terminal you are all set to work with Python and Pygame!
 
 3. Make sure you are in the correct directory
 
-Everytime you open a terminal, you can see where in the directory is opening.
-In the image below you can see my terminal opens by default on the iFp-CS-Summer-Learning folder.
+Every time you open a terminal, it starts in a specific directory (folder). You can check which folder you're currently working in by looking at the path displayed in your terminal.
+In the image below you can see my terminal opens by default on the iFp-CS-Summer-Learning folder:
 ![Terminal Sample](Python-To-HTML/pygbag-platformer-1/img/terminal-sample.png)
 
-We need to be runing our terminal in the project folder we are working on. 
-For that, identify the folder you are working at and make a right click. Select the option "Copy Path".
+Before running our game, we need to make sure the terminal is pointing to the correct project folder. First, locate the project folder you want to work on. Right-click on the folder and select "Copy Path".
 ![Copy path of a folder](Python-To-HTML/pygbag-platformer-1/img/copy-path.png)
 
-Once you have the path go back to your terminal and write the following: `cd` and paste the copy path.
-It would look something like this:
+Once you have copied the folder path, go back to your terminal and type `cd`, followed by a space and paste the copied path. 
+The **cd command** stands for **change directory**. It allows us to navigate between folders in the terminal. Your command should look something like this:
 ![Change path in terminal](/Users/isabelasancheztaipe/Documents/iFp/iFp-CS-Summer-Learning/Python-To-HTML/pygbag-platformer-1/img/change-path-in-terminal.png)
 
 Now you should be able to see the new path in the terminal!
