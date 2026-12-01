@@ -61,6 +61,18 @@ If that code does not work, try: `python3 main.py`
 
 Now you should be able to see a simple version of platformer game!
 
+## Connecting Main.py to our platformer game
+
+Now that we have all the tools ready to make the connection between a python file and HTML. Let's bring our personal platformer game!
+
+First of all, go to your platformer python game file. Right-click the file and select "Copy".
+
+Now let's go back to our folder pygbag-platformer-1 and Right click the folder, select "Paste".
+
+Make sure the name of your file game is different to the other file games in the folder!
+
+Now that they are in the same folder, let's enter to main.py
+
 ## Running in Browser
 The root `index.html` displays the game in an iframe. Pygbag must serve the game itself because it provides the `/cdn/` route used to download the browser version of pygame-ce; a plain `python -m http.server` cannot serve that route.
 
