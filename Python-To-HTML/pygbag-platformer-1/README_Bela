@@ -32,20 +32,27 @@ If Python outputs a description of Pygame on the terminal you are all set to wor
 
 Every time you open a terminal, it starts in a specific directory (folder). You can check which folder you're currently working in by looking at the path displayed in your terminal.
 In the image below you can see my terminal opens by default on the iFp-CS-Summer-Learning folder:
-![Terminal Sample](Python-To-HTML/pygbag-platformer-1/img/terminal-sample.png)
+
+![Terminal Sample](img/terminal-sample.png)
 
 Before running our game, we need to make sure the terminal is pointing to the correct project folder. First, locate the project folder you want to work on. Right-click on the folder and select "Copy Path".
-![Copy path of a folder](Python-To-HTML/pygbag-platformer-1/img/copy-path.png)
+
+![Copy path of a folder](img/copy-path.png)
 
 Once you have copied the folder path, go back to your terminal and type `cd`, followed by a space and paste the copied path. 
 The **cd command** stands for **change directory**. It allows us to navigate between folders in the terminal. Your command should look something like this:
-![Change path in terminal](/Users/isabelasancheztaipe/Documents/iFp/iFp-CS-Summer-Learning/Python-To-HTML/pygbag-platformer-1/img/change-path-in-terminal.png)
+
+![Change path in terminal](img/change-path-in-terminal.png)
 
 Now you should be able to see the new path in the terminal!
-![New Path](/Users/isabelasancheztaipe/Documents/iFp/iFp-CS-Summer-Learning/Python-To-HTML/pygbag-platformer-1/img/new-path.png)
 
-3. Run the game locally using the command:
+![New Path](img/new-path.png)
+
+
+4. Run the game locally using the command:
     ```python
     python3 main.py
     ```
-##
+
+## Running in Browser
+
