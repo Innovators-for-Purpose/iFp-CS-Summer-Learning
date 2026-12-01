@@ -1,0 +1,52 @@
+# Pybag: Pyhton to HTML tutorial
+
+This project will help you connect your platformer game built using python with an HTML file that will allow people see it throught a web browser.
+
+## File Structure
+
+- `main.py`: Initializes the Pygame library, sets up the display window, and runs the main function from `platformer.py`.
+- `platformer.py`: Contains the game logic and functionality for the platformer game, including game states, player controls, and rendering.
+- `index.html`: The main webpage that integrates the platformer game using Pygbag.
+- `assets`: Directory for game assets such as images, sounds, and other resources.
+
+## Setup Instructions
+
+1. Make sure Python is installed in your machine:
+
+Run the following in your terminal:
+```python
+python3 --version
+```
+If Python ouputs the version number, for example: `Python 3.12.1`.
+You have python ready to work on!
+
+2. Make sure pygame is installed in your machine:
+
+Run the following in your terminal:
+```python
+pip3 show pygame
+```
+If Python returns a description of Pygame on the terminal you are all set to work with Python and Pygame!
+
+3. Make sure you are in the correct directory
+
+Everytime you open a terminal, you can see where in the directory is opening.
+In the image below you can see my terminal opens by default on the iFp-CS-Summer-Learning folder.
+![Terminal Sample](Python-To-HTML/pygbag-platformer-1/img/terminal-sample.png)
+
+We need to be runing our terminal in the project folder we are working on. 
+For that, identify the folder you are working at and make a right click. Select the option "Copy Path".
+![Copy path of a folder](Python-To-HTML/pygbag-platformer-1/img/copy-path.png)
+
+Once you have the path go back to your terminal and write the following: `cd` and paste the copy path.
+It would look something like this:
+![Change path in terminal](/Users/isabelasancheztaipe/Documents/iFp/iFp-CS-Summer-Learning/Python-To-HTML/pygbag-platformer-1/img/change-path-in-terminal.png)
+
+Now you should be able to see the new path in the terminal!
+![New Path](/Users/isabelasancheztaipe/Documents/iFp/iFp-CS-Summer-Learning/Python-To-HTML/pygbag-platformer-1/img/new-path.png)
+
+3. Run the game locally using the command:
+    ```python
+    python3 main.py
+    ```
+##
