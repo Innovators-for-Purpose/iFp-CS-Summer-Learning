@@ -20,15 +20,7 @@ python3 --version
 If Python ouputs the version number, for example: `Python 3.12.1`.
 You have python ready to work on!
 
-2. Make sure Pygame is installed in your machine:
-
-Run the following in your terminal:
-```python
-pip3 show pygame
-```
-If Python outputs a description of Pygame on the terminal you are all set to work with Python and Pygame!
-
-3. Make sure you are in the correct directory
+2. Make sure you are in the correct directory
 
 Every time you open a terminal, it starts in a specific directory (folder). You can check which folder you're currently working in by looking at the path displayed in your terminal.
 In the image below you can see my terminal opens by default on the iFp-CS-Summer-Learning folder:
@@ -48,11 +40,26 @@ Now you should be able to see the new path in the terminal!
 
 ![New Path](img/new-path.png)
 
+3. Make sure Pybag and Pygame are install in your machine:
+Now that you are in your project directory, let's install the libraries needed for this tutorial!
 
-4. Run the game locally using the command:
-    ```python
-    python3 main.py
-    ```
+If you have already worked on the Pong and Platformer tutorials, you probably have Pygame installed. However, if you are working on a new computer or using your personal laptop, you might need to install Pygame again. Pybag is a new library for our tutorials.
+**Why are we working with Pybag?** Pybag is the bridge between our python files and the web browser. 
+
+To make things easier, we created a `requirements.txt` file containing both libraries. You can install them by running the following command in your terminal:
+```python
+pip3 install -r requirement.txt
+```
+
+5. Run the game locally using the command:
+```python
+python3 main.py
+```
 
 ## Running in Browser
 
+1. 
+
+## References:
+
+[Pybag Documentation](https://pypi.org/project/pygbag/)
