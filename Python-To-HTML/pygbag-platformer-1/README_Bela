@@ -15,8 +15,10 @@ This project will help you connect your platformer game built using python with 
 
 Run the following in your terminal:
 ```python
-python3 --version
+python --version
 ```
+If that code does not work try `pyhton3 --version`
+
 If Python ouputs the version number, for example: `Python 3.12.1`.
 You have python ready to work on!
 
@@ -41,24 +43,33 @@ Now you should be able to see the new path in the terminal!
 ![New Path](img/new-path.png)
 
 3. Make sure Pybag and Pygame are install in your machine:
-Now that you are in your project directory, let's install the libraries needed for this tutorial!
+Now that you are in your project directory, let's install the libraries needed for this tutorial: Pygame and Pygbag.
 
-If you have already worked on the Pong and Platformer tutorials, you probably have Pygame installed. However, if you are working on a new computer or using your personal laptop, you might need to install Pygame again. Pybag is a new library for our tutorials.
-**Why are we working with Pybag?** Pybag is the bridge between our python files and the web browser. 
+If you have already worked on the Pong and Platformer tutorials, you probably have Pygame installed. However, if you are working on a new computer or using your personal laptop, you might need to install Pygame again. Pygbag is a new library introduce in this tutorial. **Pygbag** is the bridge between our python files and the web browser!
 
-To make things easier, we created a `requirements.txt` file containing both libraries. You can install them by running the following command in your terminal:
+We created `requirements.txt` file containing both libraries. You can install them by running the following command in your terminal:
 ```python
-pip3 install -r requirement.txt
+pip install -r requirement.txt
 ```
+If that code does not work, try: `pip3 install -r requirement.txt`
 
 5. Run the game locally using the command:
 ```python
-python3 main.py
+python main.py
 ```
+If that code does not work, try: `python3 main.py`
+
+Now you should be able to see a simple version of platformer game!
 
 ## Running in Browser
+The root `index.html` displays the game in an iframe. Pygbag must serve the game itself because it provides the `/cdn/` route used to download the browser version of pygame-ce; a plain `python -m http.server` cannot serve that route.
 
-1. 
+1. In the terminal, start Pygbag:
+```python
+pygbag main.py
+```
+If that one does not work try: `python3 -m pygbag main.py`
+
 
 ## References:
 
