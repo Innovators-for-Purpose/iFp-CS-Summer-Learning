@@ -76,7 +76,7 @@ button:hover {
 
 .img-container{
   position:relative;
-  width: 300px;
+  width: 100%;
 }
 
 .img-container img{
@@ -98,3 +98,6 @@ button:hover {
 .img-container:hover .img-normal{
   opacity: 0;
 }
+
+/*replace and move when hover*/
+
