@@ -1,4 +1,4 @@
-# Pybag: Pyhton to HTML tutorial
+# Pygbag: Python to HTML tutorial
 
 This project will help you connect your platformer game built using python with an HTML file that will allow people play it throught a web browser.
 
