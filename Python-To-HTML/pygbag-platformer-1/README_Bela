@@ -72,7 +72,33 @@ First of all, go to **the platformer python game** file you created in a past tu
 
 Make sure the name of your file game is different to the other files in the folder!
 
-Now that they are in the same folder, let's enter to main.py
+Now that they are in the same folder, let's enter to `main.py` provided in this tutorial.
+
+The first line that we see in the file are importing libraries like asyncio, pygame and the module sys.
+We are going to edit the line `from platformer import main` because that is the line that is connecting the python file with the HTML.
+
+Let's change the `platformer` with the name of your platformer game file.
+It is important that your plartformer game has a main function because that is what is being called.
+
+Now let's go to your platfomer game and let's make sure it is ready to be connected with the main.py file.
+
+First of all your platformer game should be calling the same libraries and modules as main.py.
+Make sure to have the following code at the top of your platformer game file:
+```python
+import asyncio
+import pygame
+import system
+```
+Also, at the beginning of your main function, make sure to add `async def`, your main function should look like this:
+```python
+async def main(window)
+```
+
+Finally we also need add the code `await asyncio.sleep(0)` in the end of your main function. I suggest to you add it after the last `clock.tick()`. For example like this:
+```python
+        clock.tick(60)
+        await asyncio.sleep(0)
+```
 
 ## Running in Browser
 The root `index.html` displays the game in an iframe. Pygbag must serve the game itself because it provides the `/cdn/` route used to download the browser version of pygame-ce; a plain `python -m http.server` cannot serve that route.
@@ -87,3 +113,4 @@ If that one does not work try: `python3 -m pygbag main.py`
 ## References:
 
 [Pybag Documentation](https://pypi.org/project/pygbag/)
+[Asyncio build in library](https://realpython.com/async-io-python/)

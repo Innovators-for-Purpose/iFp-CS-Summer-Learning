@@ -1,6 +1,6 @@
 # myplatformer
 # this is my testing version of platformer
-
+import asyncio
 import pygame #loads pygame library
 import sys #loads the system where our game will be open
 
@@ -113,7 +113,7 @@ def move_player(player, velocity, platforms):
 
 ### Creating main function!
 
-def main(window):
+async def main(window):
     platforms = make_platforms()
     player = pygame.Rect(100, 470, PLAYER_SIZE, PLAYER_SIZE)
     velocity = pygame.Vector2(0, 0)
@@ -162,6 +162,7 @@ def main(window):
 
         pygame.display.flip()
         clock.tick(FPS)
+        await asyncio.sleep(0)
     
 if __name__ == "__main__": # runs the main function inside of the file "__name__"<- this name is choose by the student.
     window = pygame.display.set_mode((WIDTH, HEIGHT)) # opens the game widown and sets the size of it
