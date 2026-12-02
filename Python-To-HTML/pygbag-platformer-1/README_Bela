@@ -123,17 +123,34 @@ This line allows the browser to process other tasks while our game is running. I
         clock.tick(60)
         await asyncio.sleep(0)
 ```
-That's it! Your platformer game is now prepared for the next step: integrating it into our main.py file!
+That's it! Your platformer game is now prepared for the next step: run it on a web browser!
 
 ## Running in Browser
-The root `index.html` displays the game in an iframe. Pygbag must serve the game itself because it provides the `/cdn/` route used to download the browser version of pygame-ce; a plain `python -m http.server` cannot serve that route.
+
+To do this, we'll use Pygbag's local web server. Unlike a regular Python HTTP server, Pygbag prepares our Python game and provides the resources needed to run it inside a browser.
 
 1. In the terminal, start Pygbag:
+Open your terminal in the directory containing your `pygbag-platformer-1` folder and run the following command:
 ```python
 pygbag main.py
 ```
 If that one does not work try: `python3 -m pygbag main.py`
+This will package your game and start Pygbag's work to run it in a web browser. **Keep this terminal open!** We need it run it while we serve the title page.
 
+2. Test your platformer game: 
+Before connecting our game to the title page, let's make sure it works! Open the `index.html` file and select "Open in Integrated Browser" in VScode.
+If you can see and play your platformer game, congratulations! Your game is successfully running in the browser, and we're ready to connect it to our title page!
+
+3. Start a second terminal:
+Now, open a second terminal in your pygbag-platformer-1 project directory. We need this second terminal to serve our title page. Run the following command:
+```python
+python -m http.server 8001
+```
+If that command doesn't work, try: `python3 -m http.server 8001` Keep this terminal **open too!**
+
+4. Open `http://localhost:8001`. The iframe connects to Pygbag at `http://localhost:8000`.
+
+If the build command reports that it cannot find main.py, check that your two terminals are working on the right directory:`Python-To-HTML/pygbag-platformer-1`.
 
 ## References:
 
