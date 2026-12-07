@@ -49,9 +49,9 @@ If you have already worked on the Pong and Platformer tutorials, you probably ha
 
 We created `requirements.txt` file containing both libraries. You can install them by running the following command in your terminal:
 ```python
-pip install -r requirement.txt
+pip install -r requirements.txt
 ```
-If that code does not work, try: `pip3 install -r requirement.txt`
+If that code does not work, try: `pip3 install -r requirements.txt`
 
 5. Run the game locally using the command:
 
