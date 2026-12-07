@@ -17,7 +17,7 @@ Run the following in your terminal:
 ```python
 python --version
 ```
-If that code does not work try `pyhton3 --version`
+If that code does not work try `python3 --version`
 
 If Python ouputs the version number, for example: `Python 3.12.1`. You have python ready to work on!
 
