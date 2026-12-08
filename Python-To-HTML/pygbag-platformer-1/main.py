@@ -2,7 +2,7 @@
 import asyncio
 import pygame
 import sys
-from platformer_sample import main
+from MyPlatformer import main
 
 async def run_game():
     pygame.init()
