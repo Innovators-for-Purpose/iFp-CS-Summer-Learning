@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/ifp logo.png">
+    <title>Eden Hossaena - Project: OBLIVION</title>
+    
+</head>
+<body>
+    <ul class="topbar">
+        <li class="navtab"><a href="index.html">Home</a></li>
+        <li class="navtab"><a href="skills+projects.html">Skills and Projects</a></li>
+        <li class="navtab"><a href="interests.html">Interests</a></li>
+    </ul>
+
+    <a style="width:fit-content;height:fit-content;" href="https://innovatorsforpurpose.org/"> <img class="ifp" src="images/ifp logo.png" alt="iFp logo"> </a>
+
+    <div class="dialog-box" id="dialog-box">
+            <p>Got any other questions?</p>
+            <button onclick="showOptionOne()" class="bonusButton" id="paddedButton">University?</button>
+            <button onclick="showOptionTwo()" class="bonusButton" id="paddedButton">Fun fact</button>
+            <button onclick="showOptionThree()" class="bonusButton" id="paddedButton">About the Site</button>
+            <p id="answer-text"></p>
+        </div>
+        <button id="openDialogue" class="bonusButton" style="padding: 12px 18px;" onclick="openDialogue()">?</button>
+
+
+    <break></break>
+
+    <div class="profile-box">
+        <div class="top-section">
+            <h1 float="center">Vicariosity</h1>
+        </div>
+
+        <div id="info">
+            <div class="carousel">
+                <div class="img-wrap">
+                    <img src="curiosity/curiosity1.jpg" alt="1">
+                    <img src="curiosity/curiosity2.webp" alt="2">
+                    <img src="curiosity/curiosity3.jpg" alt="3">
+                </div>
+                <button class="btn prev">‹</button>
+                <button class="btn next">›</button>
+            </div>
+
+            <p class="proj-text">
+            &nbsp;&nbsp;As a part of the Rivers School Robotics Stem Seminar, or STEMinar, I got to build a robot based on a specific idea. I chose to make mine in the likeness of the Curiosity Mars rover. Obviously, it’s not quite as good--it couldn’t actually handle the atmosphere or terrain of Mars, and it’s a lot smaller--but I was able to replicate the key movement systems in a robot that’s about the size of a medium dog. The restraints I faced in comparison to what the researchers at NASA were able to produce inspired my robot’s name, a play on “Vicarious” and “Curiosity” that I interpret as “the desire to experience new things through the experiences of others”.
+            </p>
+            <ul>
+                <li>Main goal: Rocker Bogie suspension system</li>
+                <ul>
+                    <li>“Rocker”: Larger main sections of wheels connected by differential through the chassis; allows for main body to rotate freely while wheels stay aligned</li>
+                    <li>“Bogie”: Smaller, lower wheel setup that allows for more rotation</li>
+                </ul>
+                <li>Practical use: All wheels remain on the ground regardless of roughness of terrain</li>
+                <ul>
+                    <li>Downsides: Slower, bulky, chassis requires a precise counterbalance system to not tip over</li>
+                </ul>
+                <li>Challenges:</li>
+                <ul>
+                    <li>Limit on size: couldn’t make an exact replica of the Curiosity systems, had to design my own Rocker-Bogie</li>
+                    <li>No custom materials: had to find workaround to inability to properly counterbalance the chassis</li>
+                </ul>
+            </ul>
+        </div>
+            
+        </div>
+    </div>
+
+
+</body>
+<script src="script.js"></script>
+</html>

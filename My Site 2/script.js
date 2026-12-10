@@ -34,10 +34,8 @@ function openDialogue() {
 
 function showOptionOne() {
     const text = document.getElementById("answer-text")
-    document.getElementById("answer-text").innerHTML = 'You can find me on my Linkedin <a href="https://www.linkedin.com/in/eden-hossaena">here</a>.';
-    const link = document.getElementById("linkedin")
-    link.style.display = "block"
-    text.style.display = "none"
+    text.textContent = 'I am applying to several schools currently; wish me luck!';
+    text.style.display = "block"
     /*if (text.style.display != "block") {
         text.style.display = "block";
     } else  {
@@ -48,8 +46,6 @@ function showOptionOne() {
 function showOptionTwo() {
     const text = document.getElementById("answer-text")
     text.textContent = "My favorite drink is root beer!"
-    const link = document.getElementById("linkedin")
-    link.style.display = "none"
     text.style.display = "block"
      /*if (text.style.display != "block") {
         text.style.display = "block";
@@ -62,8 +58,6 @@ function showOptionThree() {
     const text = document.getElementById("answer-text")
     text.textContent = "I was able to code this site myself with the help of iFp’s portfolio tutorial! All of the styling was decided on by yours truly."
     text.style.display = "block"
-    const link = document.getElementById("linkedin")
-    link.style.display = "none"
     /* if (text.style.display != "block") {
         text.style.display = "block";
     } else  {
@@ -102,3 +96,11 @@ setInterval(() => {
 */
 
 showImg();
+
+function copyEmail() {
+  //var copyText = document.getElementById("email");
+  //copyText.select();
+  //copyText.setSelectionRange(0, 99999);
+  navigator.clipboard.writeText("ehossaena@gmail.com");
+  alert("Copied ehossaena@gmail.com ");
+}

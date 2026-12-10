@@ -19,12 +19,12 @@
 
      <div class="dialog-box" id="dialog-box">
             <p>Got any other questions?</p>
-            <button onclick="showOptionOne()" class="bonusButton">Getting in touch</button>
-            <button onclick="showOptionTwo()" class="bonusButton">Fun fact</button>
-            <button onclick="showOptionThree()" class="bonusButton">About the Site</button>
+            <button onclick="showOptionOne()" class="bonusButton" id="paddedButton">University?</button>
+            <button onclick="showOptionTwo()" class="bonusButton" id="paddedButton">Fun fact</button>
+            <button onclick="showOptionThree()" class="bonusButton" id="paddedButton">About the Site</button>
             <p id="answer-text"></p>
         </div>
-        <button id="openDialogue" class="bonusButton" onclick="openDialogue()">?</button>
+        <button id="openDialogue" class="bonusButton" style="padding: 12px 18px;" onclick="openDialogue()">?</button>
 
 
     <break></break>
@@ -37,13 +37,14 @@
 
         <div id="info">
             <h2 id="title">About Me</h2>
-            <p id="description">Hello! I’m Eden, an 18 year old Ethiopian-American coder with a passion for web design and game development. I’ve been working with Innovators for Purpose for a little over two years now, and this website is the culmination of several skills I have learned in that time and other influences that led me into the field of coding. Feel free to browse around and learn more about my work.</p>
+            <p id="description">Hello! I’m Eden, an 18 year old Ethiopian-American senior in high school with a passion for web design and game development. I’ve been working with Innovators for Purpose for a little over two years now, and this website is the culmination of several skills I have learned in that time and other influences that led me into the field of coding. Feel free to browse around and learn more about my work.</p>
             <br>
             <h2 id="title">Contact Info</h2>
             <div id="links-grid">
                 <a href="https://www.linkedin.com/in/eden-hossaena/">My LinkedIn</a>
                 <a href="https://github.com/EdenExists">My Github</a>
-                <p id="description" style="float:none;">My email</p>
+                <!-- <input type="text" value="My Email" id="email"> -->
+                <button onclick="copyEmail()" id="emailButton">My Email</button>
         </div>
             
         </div>
