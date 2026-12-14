@@ -35,9 +35,6 @@ body {
     background-color: #ffffff;
     color: #1a202c;
     position: relative;
-    /* Covers the top border of the content box */
-    margin-bottom: -1px; 
-    padding-bottom: 11px;
 }
 
 
