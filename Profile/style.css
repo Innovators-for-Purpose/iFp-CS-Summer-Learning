@@ -28,7 +28,7 @@ body{
   cursor: url("img/CursorH.png"), auto;
 }
 
-/* Active Tab (Merges with the folder body) */
+/* Active Tab */
 .tab-active {
   text-decoration: none;
   color: #18181b;
@@ -43,7 +43,8 @@ body{
 .description{
     text-align: center;
     font-family: "BBH Bogle", serif;
-    color: rgb(96, 95, 95)
+    color: rgb(96, 95, 95);
+    margin-bottom: 20px;
 }
 
 /* Images of my OC */
@@ -66,19 +67,11 @@ body{
     font-family: "BBH Bogle", serif;
     text-align: center; 
     font-size: 120px;
+    margin-top: 1px;
     margin-bottom: 40px;
     color: rgb(51, 51, 51);
     letter-spacing: 4px;
-
 }
-h1{
-    margin:0;
-}
-h2{
-    margin-top:1;
-    margin-bottom:0;
-}
-
 
 .profile-card{
     align-items: center;
@@ -89,9 +82,10 @@ h2{
 .title{
     font-family: "BBH Bogle", serif;
     text-align: center;
-    font-size: 110px;
+    font-size: 100px;
     color: rgb(124, 122, 122);
-    letter-spacing: 4px;
+    margin-top: 10px;
+    margin-bottom: 1px;
 }
 
 .box{
