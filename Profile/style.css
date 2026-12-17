@@ -8,7 +8,6 @@ body{
   display: flex;
   gap: 0px;
   font-family: "Schoolbell";
-  border-bottom: 1px solid #a1a1aa;
 }
 
 /* Tabs */
@@ -20,10 +19,13 @@ body{
   border: 1px solid #a1a1aa;
   border-bottom: none;/* so it doesn't look like a button */
   font-weight: 600;
+  border-bottom: 1px solid #a1a1aa;
+  cursor: url("img/CursorH.png"), auto;
 }
 
 .tab:hover {
   background-color: #f4f4f5;
+  cursor: url("img/CursorH.png"), auto;
 }
 
 /* Active Tab (Merges with the folder body) */
@@ -35,8 +37,8 @@ body{
   padding: 10px 22px;
   font-family: "Schoolbell";
   border-bottom: none;
+  cursor: url("img/CursorH.png"), auto;
 }
-
 
 .description{
     text-align: center;
