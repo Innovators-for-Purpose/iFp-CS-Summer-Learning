@@ -3,17 +3,10 @@ body{
     cursor: url("img/Cursor.png"), auto;
 }
 
-/* Container */
-.folder-wrapper {
-  max-width: 700px;
-  margin: 40px auto;
-  font-family: "Schoolbell", cursive;
-}
-
 /* Tab Row */
 .folder-tabs {
   display: flex;
-  gap: 6px;
+  gap: 8px;
   padding-left: 15px; /* Offsets the first tab like a real manila folder */
   font-family: "Schoolbell";
 }
@@ -29,7 +22,6 @@ body{
   border-radius: 10px 10px 0 0; /* Rounds only the top corners */
   font-weight: 600;
   transition: background-color 0.2s, transform 0.1s;
-  font-family: "Schoolbell";
 }
 
 .tab:hover {
@@ -37,14 +29,16 @@ body{
 }
 
 /* Active Tab (Merges with the folder body) */
-.tab.active {
-  background-color: #ffffff;
+.tab-active {
+  text-decoration: none;
   color: #18181b;
   position: relative;
   z-index: 2; /* Brings the tab in front of the body's top border */
   margin-bottom: -2px; /* Pulls the tab down to cover the border */
   padding-bottom: 12px;
+  font-family: "Schoolbell";
 }
+
 
 .description{
     text-align: center;
