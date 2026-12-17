@@ -3,7 +3,50 @@ body{
     cursor: url("img/Cursor.png"), auto;
 }
 
-.header{
+/* Container */
+.folder-wrapper {
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: "Schoolbell", cursive;
+}
+
+/* Tab Row */
+.folder-tabs {
+  display: flex;
+  gap: 6px;
+  padding-left: 15px; /* Offsets the first tab like a real manila folder */
+  font-family: "Schoolbell";
+}
+
+/* Individual Tabs */
+.tab {
+  text-decoration: none;
+  color: #555;
+  background-color: #e4e4e7; /* Darker shade for inactive tabs */
+  padding: 10px 22px;
+  border: 2px solid #a1a1aa;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0; /* Rounds only the top corners */
+  font-weight: 600;
+  transition: background-color 0.2s, transform 0.1s;
+  font-family: "Schoolbell";
+}
+
+.tab:hover {
+  background-color: #f4f4f5;
+}
+
+/* Active Tab (Merges with the folder body) */
+.tab.active {
+  background-color: #ffffff;
+  color: #18181b;
+  position: relative;
+  z-index: 2; /* Brings the tab in front of the body's top border */
+  margin-bottom: -2px; /* Pulls the tab down to cover the border */
+  padding-bottom: 12px;
+}
+
+.description{
     text-align: center;
     font-family: "BBH Bogle", serif;
     color: rgb(96, 95, 95)
@@ -87,12 +130,13 @@ button {
     left: 7px;
     margin:    6px;
     box-shadow: 10px 5px 5px rgba(144, 66, 66, 0.353);
-    font-family: "Playfair Display", serif;
+    font-family: "Schoolbell", cursive;
 }
 
 .button-box{
     padding-top: 0px;
     padding-bottom: 60px;
+    font-family: "Schoolbell", cursive;
 }
 
 
@@ -104,4 +148,10 @@ button {
 
 .bbh-bogle-regular {
   font-family: "BBH Bogle", sans-serif;
+}
+
+.schoolbell-regular {
+  font-family: "Schoolbell", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
