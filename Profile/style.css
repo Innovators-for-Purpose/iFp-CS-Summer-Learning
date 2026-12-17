@@ -3,21 +3,22 @@ body{
     cursor: url("img/Cursor.png"), auto;
 }
 
-/* Tab Row */
+/* Menu */
 .folder-tabs {
   display: flex;
   gap: 8px;
   padding-left: 15px; /* Offsets the first tab like a real manila folder */
   font-family: "Schoolbell";
+  border-bottom: 1px solid #a1a1aa;
 }
 
-/* Individual Tabs */
+/* Tabs */
 .tab {
   text-decoration: none;
   color: #555;
   background-color: #e4e4e7; /* Darker shade for inactive tabs */
   padding: 10px 22px;
-  border: 2px solid #a1a1aa;
+  border: 1px solid #a1a1aa;
   border-bottom: none;
   border-radius: 10px 10px 0 0; /* Rounds only the top corners */
   font-weight: 600;
@@ -33,9 +34,7 @@ body{
   text-decoration: none;
   color: #18181b;
   position: relative;
-  z-index: 2; /* Brings the tab in front of the body's top border */
-  margin-bottom: -2px; /* Pulls the tab down to cover the border */
-  padding-bottom: 12px;
+  padding: 10px 22px;
   font-family: "Schoolbell";
 }
 
