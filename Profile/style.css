@@ -121,8 +121,6 @@ h2{
 /* buttons */
 
 button {
-    background-color: #83473a;
-    color: #ffffff;
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
@@ -133,10 +131,21 @@ button {
     font-family: "Schoolbell", cursive;
 }
 
+.image-button {
+  /* Set the image path */
+  background-image: url('img/empty-button.png');
+  /* Scale the image to fill the entire button */
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  border: none;
+}
+
 .button-box{
     padding-top: 0px;
     padding-bottom: 60px;
     font-family: "Schoolbell", cursive;
+    color: #18181b;
 }
 
 
