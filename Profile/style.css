@@ -50,8 +50,13 @@ body{
 /* Images of my OC */
 .Joy{
     border: 20px solid transparent;
-    border-width: 250px;
+    border-width: 5px;
     background-image: url('img/Border.png');
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+    background-size: cover;
+    border-radius: 16px;
 }
 
 .Bottle{
@@ -125,6 +130,7 @@ body{
 /* buttons */
 
 button{
+    background-image: url('img/empty-button.png');
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
@@ -132,6 +138,7 @@ button{
     left: 7px;
     margin: 6px;
     font-family: "Schoolbell", cursive;
+    background-color: transparent;
 }
 
 .image-button {
@@ -141,13 +148,14 @@ button{
   background-size: cover; 
   background-position: center; 
   background-repeat: no-repeat;
+  font-family: "Schoolbell", cursive;
+  display: flex;
   border: none;
 }
 
 .button-box{
     padding-top: 0px;
     padding-bottom: 60px;
-    font-family: "Schoolbell", cursive;
     color: #18181b;
 }
 
