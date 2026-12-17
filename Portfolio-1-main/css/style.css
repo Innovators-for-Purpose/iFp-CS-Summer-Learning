@@ -1,0 +1,82 @@
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+body{
+    background-color: rgb(255, 166, 0);
+    background-image: radial-gradient(circle, #ffba3b 0%, #ff8398 100%);
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+h1, h2, h3{
+    color: rgb(30, 0, 255); 
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 242;
+    font-style: normal;
+}
+
+
+h1{
+    font-size: 2.986rem;
+}
+h2{
+    font-size: 2.488rem;
+}
+h3{
+    font-size: 2.074rem;
+}
+p{
+    color: rgb(97, 20, 148);
+    line-height: 1.6;
+}
+
+section{
+    height: 300px;
+    margin: 10rem;
+}
+
+.bitcount-grid-double {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 242;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+}
+.icon{
+    color: purple;
+}
+
+.navbar {
+  background-color: rgb(255, 204, 192);
+  padding: 0 100px;
+}
+.nav-links {
+  list-style: none; 
+  display: flex;         
+  gap: 10px;             
+}
+.nav-links a {
+  display: block;        
+  color: purple;
+  text-decoration: none; 
+  padding: 16px 20px;
+  font-family: sans-serif;
+  transition: background-color 0.2s ease;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border: 2px solid black;
+}
+/* add an image */
+/* add some description / detail to extracurriculars and projects. */
+   

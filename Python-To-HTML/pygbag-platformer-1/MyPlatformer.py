@@ -5,10 +5,10 @@ import sys
 
 
 Width, Height = 900, 600
-FPS = 60
+FPS = 360
 World_Width = 10000
-Player_Size = 100
-Move_Speed = 25
+Player_Size = 50
+Move_Speed = 100
 Jump_Speed = -14
 Gravity = 0.6
 
@@ -21,7 +21,7 @@ Hill_Near = (64, 64, 64)
 Ground = (115, 115, 208)
 Platform_Top = (255, 255, 255)
 Platform_Side = (115, 115, 208)
-Player_Color = (255, 0, 0)
+Player_Color = (0, 0, 9)
 Player_Face = (0, 0, 0)
 Ink = (255, 0, 255)
 
