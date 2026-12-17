@@ -45,6 +45,22 @@ body{
     color: rgb(96, 95, 95)
 }
 
+/* Images of my OC */
+.Joy{
+    border: 20px solid transparent;
+    border-width: 250px;
+    background-image: url('img/Border.png');
+}
+
+.Bottle{
+    width: 250px;
+}
+
+.Me{
+    width: 250px;
+}
+
+/* Visual things*/
 .name-me{
     font-family: "BBH Bogle", serif;
     text-align: center; 
@@ -84,7 +100,7 @@ h2{
 
 }
 .box img{
-    transition: opacity 0.3s ease;
+    transition: opacity 0s ease;
 
 }
 
@@ -113,14 +129,13 @@ h2{
 
 /* buttons */
 
-button {
+button{
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
     cursor: url("img/CursorH.png"), auto;
     left: 7px;
-    margin:    6px;
-    box-shadow: 10px 5px 5px rgba(144, 66, 66, 0.353);
+    margin: 6px;
     font-family: "Schoolbell", cursive;
 }
 
