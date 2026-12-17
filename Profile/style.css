@@ -48,23 +48,23 @@ body{
 }
 
 /* Images of my OC */
+.gallery{
+    display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;   
+}
+
 .Joy{
     border: 20px solid transparent;
     border-width: 5px;
     background-image: url('img/Border.png');
-    width: 200px;
-    height: 200px;
+    width: 300px;
+    height: 300px;
     padding: 5px;
     background-size: cover;
     border-radius: 16px;
-}
-
-.Bottle{
-    width: 250px;
-}
-
-.Me{
-    width: 250px;
+    object-fit: cover;
 }
 
 /* Visual things*/
@@ -97,6 +97,7 @@ body{
     position: relative;
     width: 10%;
     margin-left: 42%;
+    flex-wrap: wrap;
 
 }
 .box img{
