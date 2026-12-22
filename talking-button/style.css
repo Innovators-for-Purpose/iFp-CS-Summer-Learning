@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    text-align: center;
+    padding-top: 50px;
+}
+.talking-button {
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background-color: #5b7ff3;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.talking-button:hover {
+    background-color: #3d63db;
+    transform: scale(1.1);
+}
+.dialog-box {
+    display: none;
+    margin: 20px auto;
+    padding: 16px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+}
+.dialog-box button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #5b7ff3;
+    color: white;
+    cursor: pointer;
+}
+
+.dialog-box button:hover {
+    background-color: #3d63db;
+}
+#response {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
